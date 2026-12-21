@@ -6,7 +6,23 @@
 .unit{width:32px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.qty input{width:48px}.price:empty{display:none}
 @media(max-width:420px){.qty input{width:42px}.qty button{width:25px}.unit{width:27px}.qty{gap:2px}.edit{padding:4px}}
 .favorite{flex:none;border:0;background:transparent;color:#788797;font-size:23px;padding:3px;line-height:1;min-width:25px}.favorite[aria-pressed=true]{color:#a76b00}.favorites summary{background:#fff1cf}.favorite-origin{font-size:11px;color:#60758a}.favorite-empty{padding:10px;margin:0;color:#60758a;font-size:13px}
-</style></head><body><header><h1>🛒 Mi mercado</h1><small style="color:#dce7f3">Lista privada de compras · v1.4</small></header><main><div class="bar"><select id="lists" aria-label="Lista"></select><button id="addList">+ Lista</button><button id="editList">Editar lista</button></div><div class="stats" id="stats"></div><div class="bar"><button class="primary" id="reset">Nueva compra · poner a cero</button></div><div class="bar"><button id="saveFile">Guardar JSON</button><button id="openFile">Abrir JSON</button><input type="file" id="file" accept=".json,application/json" hidden></div><input id="search" class="wide" type="search" placeholder="Buscar artículo…"><div class="bar" id="filters"><button data-filter="all" class="active">Todos</button><button data-filter="selected">Seleccionados</button><button data-filter="pending">Pendientes</button></div><div id="content"></div><button id="addShop" class="wide">+ Establecimiento</button><p class="foot" id="status"></p><p class="foot">Los datos se guardan en este dispositivo. Exporte el JSON a iCloud Drive para transferirlos. No se calcula el importe total.</p></main><dialog id="modal"></dialog>
+
+/* v1.5: controles compactos en pantallas estrechas */
+@media (max-width: 480px) {
+  .item { gap: 2px; padding: 5px 4px; min-height: 48px; }
+  .item input[type=checkbox] { width: 17px; height: 17px; margin: 0 3px; }
+  .item .favorite { font-size: 17px; min-width: 24px; width: 24px; min-height: 44px; padding: 0; }
+  .item .desc { font-size: 13px; overflow-wrap: anywhere; }
+  .item .favorite-origin { font-size: 10px; line-height: 1.25; }
+  .item .edit { width: 23px; min-height: 44px; padding: 0; flex: none; }
+  .item .qty { gap: 2px; }
+  .item .qty button { width: 25px; height: 44px; font-size: 17px; }
+  .item .qty input { width: 30px; height: 44px; padding: 0 1px; font-size: 16px; font-variant-numeric: tabular-nums; }
+  .item .qty input:focus { width: 64px; }
+  .item .unit { width: 24px; font-size: 10px; }
+  #filters button { font-size: 12px; padding-inline: 3px; }
+}
+</style></head><body><header><h1>🛒 Mi mercado</h1><small style="color:#dce7f3">Lista privada de compras · v1.5</small></header><main><div class="bar"><select id="lists" aria-label="Lista"></select><button id="addList">+ Lista</button><button id="editList">Editar lista</button></div><div class="stats" id="stats"></div><div class="bar"><button class="primary" id="reset">Nueva compra · poner a cero</button></div><div class="bar"><button id="saveFile">Guardar JSON</button><button id="openFile">Abrir JSON</button><input type="file" id="file" accept=".json,application/json" hidden></div><input id="search" class="wide" type="search" placeholder="Buscar artículo…"><div class="bar" id="filters"><button data-filter="all" class="active">Todos</button><button data-filter="selected">Seleccionados</button><button data-filter="pending">Pendientes</button></div><div id="content"></div><button id="addShop" class="wide">+ Establecimiento</button><p class="foot" id="status"></p><p class="foot">Los datos se guardan en este dispositivo. Exporte el JSON a iCloud Drive para transferirlos. No se calcula el importe total.</p></main><dialog id="modal"></dialog>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), key='mi-mercado-v1', units=['kg','g','ud','paquete','bandeja','l','ml','docena','manojo','botella','pieza'];
