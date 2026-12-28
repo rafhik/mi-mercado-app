@@ -44,7 +44,7 @@
 #stats{display:flex;justify-content:space-evenly;align-items:center;gap:5px;padding:0 3px;min-height:32px;height:32px;border-radius:4px;font-size:13px}
 #stats span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 #stats svg{width:16px;height:16px;flex:none;stroke-width:1.9;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
-.item.purchase-pending{background-color:#FFFBEE}
+.item.purchase-pending{background-color:#FFF8DF}
 #stats .st-total{color:#245b8d}#stats .st-pending{color:#946400}#stats .st-done{color:#27834d}
 .json-bar button{height:32px;min-height:32px;padding:2px 3px;white-space:nowrap;font-size:12px;border-radius:4px}
 #editTop[inert],#editArea[inert]{opacity:.55}
@@ -56,7 +56,7 @@
  #stats{font-size:12px}.json-bar{gap:4px}.json-bar button{font-size:11.5px}
  #sessionEmail{max-width:105px}#logout{padding:3px 6px}
 }
-</style></head><body><header><h1>🛒 Mi mercado</h1><small style="color:#dce7f3">Lista privada compartida · v2.0.1</small></header><main>
+</style></head><body><header><h1>🛒 Mi mercado</h1><small style="color:#dce7f3">Lista privada compartida · v2.0.2</small></header><main>
 <div id="sessionBar" class="session-bar"><div id="syncState" role="status" aria-live="polite"><span id="syncDot"></span><span id="syncText">Cargando…</span></div><div id="account" hidden><span id="sessionEmail"></span><button id="logout">Salir</button></div></div>
 <p id="notice" role="alert" hidden></p><p class="foot" id="exportStatus" role="status" hidden></p><button id="downloadFallback" type="button" class="wide" hidden>Descargar JSON</button><button id="retrySync" type="button" class="wide" hidden>Volver a conectar</button><button id="saveRecovery" type="button" class="wide" hidden>Guardar JSON de recuperación</button><button id="bootRetry" onclick="location.reload()" class="wide" hidden>Volver a cargar</button>
 <section id="loginPanel" class="login-panel"><h2>Acceso privado</h2><form id="loginForm"><label for="loginEmail">Correo electrónico</label><input id="loginEmail" type="email" autocomplete="username" required autocapitalize="off"><label for="loginPassword">Contraseña de Mi mercado</label><input id="loginPassword" type="password" autocomplete="current-password" required><button id="loginButton" class="primary wide" disabled>Iniciar sesión</button></form><p class="foot">Utiliza solamente dispositivos de confianza. La aplicación puede guardar una copia local de los datos compartidos.</p></section>
