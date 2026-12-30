@@ -1,8 +1,8 @@
-/* Mi mercado v2.0.5 - solo caché de código, no de respuestas de Firebase. */
+/* Mi mercado v2.0.6 - solo caché de código, no de respuestas de Firebase. */
 "use strict";
 const scope=self.registration.scope;
 const prefix="mi-mercado-shell:"+scope+":";
-const cacheName=prefix+"2.0.5";
+const cacheName=prefix+"2.0.6";
 const shell=new URL("index.html",scope).href;
 const sdk="https://www.gstatic.com/firebasejs/13.5.1/";
 self.addEventListener("install",event=>{
